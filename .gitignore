@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+.env*
+!.env.example
+.vercel
+/Manish_Bambeshwar_Resume.pdf
+/manishphoto.jpeg
+AGENTS.md
